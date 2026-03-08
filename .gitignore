@@ -1,0 +1,41 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Java build output
+classes/
+*.class
+
+# Generated job artifacts
+/crawler.jar
+/indexer.jar
+/pagerank.jar
+/job-*.jar
+/__worker*.jar
+/__worker/
+
+# Runtime state
+/data/
+/runtime/
+/logs/
+/worker1/
+/running-search-engine.txt
+
+# Logs and temp files
+*.log
+*.out
+*.err
+*.pid
+*.tmp
+*.bak
+
+# Local test artifacts
+/integrated/test_results.json
